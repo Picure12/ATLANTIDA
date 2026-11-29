@@ -18,7 +18,7 @@ if (menos && mas && total) {
     let contador = 0;
 
     function actualizarContador() {
-        total.textContent = contador;
+        total.textContent = contador;m
         menos.disabled = contador === 0;
     }
 
