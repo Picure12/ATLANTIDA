@@ -14,7 +14,52 @@ if (titulo1 && parrafo1) {
 const sumar2 = document.querySelector("#sumar");
 const total2 = document.querySelector("#total");
 
+<<<<<<< HEAD
 let contador2 = 0;
+=======
+if (menos && mas && total) {
+
+    let contador = 0;
+
+    function actualizarContador() {
+        total.textContent = contador;m
+        menos.disabled = contador === 0;
+    }
+
+    mas.addEventListener("click", function() {
+        contador++;
+        actualizarContador();
+    });
+
+    menos.addEventListener("click", function() {
+        if (contador > 0) {
+            contador--;
+        }
+        actualizarContador();
+    });
+
+    actualizarContador();
+};
+// EJERCICIO 3
+
+const busqueda = document.querySelector("#busqueda");
+
+if (busqueda) {
+
+    const elementos = document.querySelectorAll("#lista li");
+
+    busqueda.addEventListener("input", function() {
+
+        const texto = busqueda.value.trim().toLowerCase();
+
+        elementos.forEach(function(elemento) {
+
+            const nombre = elemento.textContent.toLowerCase();
+
+            elemento.hidden = !nombre.includes(texto);
+
+        });
+>>>>>>> b0622234fd7f0aaa10b6c3cf2675ccce47221e0d
 
 if (sumar2 && total2) {
     sumar2.addEventListener("click", function() {
