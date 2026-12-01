@@ -5,6 +5,7 @@ session_start();
 
 $usuario = $_SESSION['usuario'] ?? 'Invitado';
 
+?>
 
 <!DOCTYPE html>
 <html lang="en">
